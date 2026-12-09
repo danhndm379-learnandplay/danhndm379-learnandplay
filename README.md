@@ -16,6 +16,7 @@ I like connecting data, processes and people. Most of my work so far has been ab
 | [Sales deal board](https://github.com/danhndm379-learnandplay/sales-deal-board-demo) | Turns six regional tables into one live, checked list ([page](https://portfolio-duc-minh-danh-nguyen.vercel.app/projects/sales-deal-board)) | Google Sheets, Apps Script, Python | Illustrative |
 | [Lead follow-up report](https://github.com/danhndm379-learnandplay/lead-n-sales-follow-up-report) | Shows which leads were missed, are waiting or have stalled ([page](https://portfolio-duc-minh-danh-nguyen.vercel.app/projects/lead-follow-up-report)) | Python, pandas | Illustrative |
 | [Nightly price prediction](https://github.com/danhndm379-learnandplay/price-prediction-challenge) | Runner-up for the most accurate predictions in a class challenge ([page](https://portfolio-duc-minh-danh-nguyen.vercel.app/projects/price-prediction-challenge)) | Python, pandas, scikit-learn | Course |
+| [Order process thesis](https://portfolio-duc-minh-danh-nguyen.vercel.app/projects/hiava-order-process) | A nine-step process from closed deal to delivery for a Finnish start-up (no code) | Lean Six Sigma, Balanced Scorecard, service design | Published thesis |
 
 ## How I work
 
